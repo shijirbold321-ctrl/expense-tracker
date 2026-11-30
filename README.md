@@ -2,7 +2,7 @@
 
 A clean, responsive expense tracker built with React and Vite.
 
-**Live demo:** _add your Vercel link here_
+**Live demo:** https://expense-tracker-dymp.vercel.app
 
 ## Features
 - Add and delete expenses (title, amount, category, date)
